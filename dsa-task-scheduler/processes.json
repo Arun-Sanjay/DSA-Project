@@ -1,0 +1,4 @@
+[
+  { "pid": "P1", "arrival_time": 0, "queue": "USER", "priority": 0, "bursts": [5, 2, 1] },
+  { "pid": "P2", "arrival_time": 1, "queue": "USER", "priority": 1, "bursts": [3] }
+]
